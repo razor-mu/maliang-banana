@@ -34,6 +34,12 @@
       border:1px solid rgba(43,77,102,.35);
       padding:10px 12px;border-radius:16px
     }
+    .deprecation-banner{
+      margin-top:16px;padding:12px 14px;border-radius:12px;
+      border:1px solid var(--warn);background:rgba(178,104,0,.12);
+      color:var(--warn);font-weight:700;display:flex;align-items:center;gap:8px
+    }
+    .deprecation-banner::before{content:"⚠️";font-size:18px}
     .author-item{display:flex;align-items:center;gap:6px;font-size:14px}
     .badge{padding:6px 10px;border-radius:999px;border:1px solid rgba(43,77,102,.3);background:#f0f4f8;font-weight:700;color:var(--sky)}
     .highlight{color:var(--jade);font-weight:800}
@@ -228,6 +234,7 @@ html{ -webkit-text-size-adjust: 100%; }
       <span class="author-item">GitHub：<span class="xbrand">razor-mu</span></span>
       <span class="spacer"></span>
     </div>
+    <div class="deprecation-banner">本项目已弃用，当前页面仅供参考，相关功能不再维护。</div>
   </header>
   <main>
     <section class="steps">
